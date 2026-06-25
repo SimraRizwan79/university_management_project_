@@ -1,0 +1,25 @@
+{
+    "students": [
+        {
+            "student_id": "S001",
+            "full_name": "Alice Khan",
+            "age": 20,
+            "degree_program": "Computer Science",
+            "university": "Gisma University",
+            "email": "alice.khan@example.com",
+            "courses": [
+                {
+                    "course_name": "Python Basics",
+                    "course_id": "CS101",
+                    "grade": 88.0
+                }
+            ]
+        }
+    ],
+    "courses": [
+        {
+            "course_name": "Python Basics",
+            "course_id": "CS101"
+        }
+    ]
+}
